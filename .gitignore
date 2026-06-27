@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+ENV/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Gradio cache & temporary files
+.gradio/
+
+# OS specific
+.DS_Store
+Thumbs.db
